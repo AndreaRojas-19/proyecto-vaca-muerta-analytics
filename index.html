@@ -13,7 +13,7 @@
 <body>
 
     <main>
-        <h1>Reporte de producción: Cuenca Neuquina</h1>
+        <h1 class="título-principal">Reporte de producción: Cuenca Neuquina</h1>
         <img src="img/Img_principal_VacaMuerta.png" alt="Extracción de petróleo" width="700" height="400">
         
         <section>
@@ -42,15 +42,14 @@
             
             </ul>
                 
-        
-
         </section>     
 
         <section>
-            <figure>
 
                 <h4>YPF cerró el <em>mejor</em> primer trimestre de su historia con Vaca Muerta como motor</h4>   
            
+            <figure>
+
                 <a href="https://vacamuerta.ar/ypf-cerro-el-mejor-primer-trimestre-de-su-historia-con-vaca-muerta-como-motor/" target="_blank">
                     <img src="img/YPF_produccionTotal.png" alt="YPF producción total del primer trimestre" width="600" height="300"></a>
                 
@@ -63,7 +62,7 @@
             <h2>Los proyectos de expansión más importantes para 2026</h2>
             <p> Debido a que la producción ha superado la infraestructura existente, los proyectos se centran en desbloquear la capacidad exportadora de petróleo y gas.</p>
                 
-            <p>Las iniciativas más relevantes son:  
+            <>Las iniciativas más relevantes son:  
             <ol>
                 <li><strong><em>Infraestructura de Exportación de Petróleo</em></strong>: El proyecto más crítico es el oleoducto Vaca Muerta Oil Sur (VMOS), una obra de 3000 millones de dólares liderada por  YPF junto a Vista Energy, Pampa Energía, Pan American Energy, Shell, Chevron, Pluspetrol y Tecpetrol.  Este ducto de 437 kilómetros unirá Allen con Punta Colorada (Río Negro) para exportar crudo directamente al Atlántico.Se espera que inicie operaciones en noviembre de 2026 con 180.000 barriles diarios, escalando a 550.000 en 2027. </li>
                 <li><strong><em>Expansión de Gas y GNL</em></strong>: En materia de gas, TGS inició la ampliación del gasoducto Perito Moreno (ex Néstor Kirchner) para aumentar su capacidad de transporte de 21 a 35 millones de metros cúbicos diarios. <p>Simultáneamente, se desarrollan proyectos de Gas Natural Licuado (GNL) en la costa.  YPF avanza en Argentina LNG en asociación con Eni y Shell, con decisiones finales de inversión esperadas para 2026.  El plan contempla la instalación de buques de licuefacción en Punta Colorada para exportar hasta 100 millones de metros cúbicos diarios entre 2027 y 2029.Por su parte, Pan American Energy impulsa su propio proyecto de GNL en el Golfo San Matías a través de Southern Energy, buscando ampliar la capacidad de exportación a 28 millones de metros cúbicos diarios hacia 2028.</p></li>
@@ -77,23 +76,21 @@
                         
             </ol>
             
-            </p>
-
-            <!-- Una opción es checkbox, que permite a los usuarios seleccionar una o varias opciones de una lista. 
+            <!-- USO DE DIV Y CLASS: Envolvemos la encuesta en una caja para darle diseño independiente -->
+            <div class="Encuesta">              
+                
                 <h4>¿Qué opinas sobre la producción petrolera en la Cuenca Neuquina?</h4>
-                <input type="checkbox" checked> Me gusta la producción petrolera
-                <input type="checkbox"> No me gusta la producción petrolera -->
-
-                <!-- Otra opción es radio button, que permite a los usuarios seleccionar solo una opción de un conjunto de opciones. -->
-                <h4>¿Qué opinas sobre la producción petrolera en la Cuenca Neuquina?</h4>
-                <input type="radio" name="opinion" checked> Me gusta la producción petrolera
-                <input type="radio" name="opinion"> No me gusta la producción petrolera
-                <button onclick="alert('¡Gracias por tu opinión!')">Enviar opinión</button>
+                <input type="radio" name="opinion" id="opcion-gusta" checked> Me gusta la producción petrolera
+                <input type="radio" name="opinion" id="opcion-no-gusta"> No me gusta la producción petrolera
+                
+               <!-- Un botón simple con una clase para el diseño -->
+                <button type="button" class="btn enviar" onclick="alert('¡Gracias por tu opinión sobre la Cuenca!')" >Enviar opinión</button>
+               
                 <br>
-                <input type="text" placeholder="Escribe tu comentario aquí" size="85">
-                <input type="submit" value="Enviar comentario" onclick="alert('¡Gracias por tu comentario!')" >
+                <input type="text" id="comentario-usuario" placeholder="Escribe tu comentario aquí" size="85"id="input-comentario">
+                <button type="button" class="btn btn-comentario" onclick="alert('¡Gracias por tu comentario!')" >Enviar comentario</button >
                          
-            </p>
+            </div>
 
         </section>
     </main>
@@ -101,6 +98,12 @@
     <footer>
         <p>© 2026 Reporte de Producción Petrolera. Todos los derechos reservados.</p>
     </footer>   
+
+    
+
+    <!-- USO DE SCRIPT SRC (Externo):  -->
+    <!-- <script src="script.js"></script> -->
+
 
 </body> 
 </html>
